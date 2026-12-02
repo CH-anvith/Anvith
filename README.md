@@ -1,7 +1,7 @@
 # Anvith
 Hey Folks!! Thanks for stopping by,  Spend some time learning about me.
 <h1 align="center">Hi 👋, I'm Anvith Reddy Chamala</h1>
-<h3 align="center">A passionate Cybersecurity Engineer</h3>
+<h3 align="center">A passionate Computer Science Engineer</h3>
 
 - 🔭 I’m currently working on **File Integration System**
 
